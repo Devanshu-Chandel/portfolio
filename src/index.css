@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-base: #0b0b0f;
+  --color-soft: #14141b;
+  --color-ink: #e8e8ee;
+  --color-muted: #9a9aab;
+  --color-accent: #ffb347;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-base);
+  color: var(--color-ink);
+}

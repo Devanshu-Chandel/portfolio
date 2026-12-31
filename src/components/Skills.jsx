@@ -22,6 +22,7 @@ const groups = [
     skills: ["Git & GitHub", "VS Code", "Postman", "Vite"],
   },
 ];
+const exploring = ["Next.js", "TypeScript"];
 
 function Skills() {
   return (
@@ -65,10 +66,20 @@ function Skills() {
         ))}
       </div>
 
-      <div className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-zinc-700 pt-8">
-        <span className="font-medium text-green-400">Currently exploring</span>
-        <span className="text-zinc-400">[Something you are learning right now]</span>
-      </div>
+      <div
+  data-aos="fade-up"
+  className="mt-12 flex flex-wrap items-center gap-3"
+>
+  <span className="text-sm text-zinc-400">Currently exploring:</span>
+  {exploring.map((item) => (
+    <span
+      key={item}
+      className="rounded-full border border-green-400 px-4 py-1.5 text-sm text-green-400"
+    >
+      {item}
+    </span>
+  ))}
+</div>
     </section>
   );
 }
